@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de Pedido</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+  <div class="container mt-5">
+    <h1 class="text-center mb-4">Formulario de Pedido</h1>
+    
+    <form class="p-4 bg-white shadow rounded pedido-form" action="#" method="post">
+      
+      <!-- Producto -->
+      <div class="mb-3">
+        <label for="producto" class="form-label">Producto</label>
+        <select id="producto" name="producto" class="form-select" required>
+          <option value="">Seleccione un producto...</option>
+          <option value="camisa">Camisa</option>
+          <option value="pantalon">Pantalón</option>
+          <option value="zapatos">Zapatos</option>
+          <option value="accesorio">Accesorio</option>
+        </select>
+      </div>
+      
+      <!-- Cantidad -->
+      <div class="mb-3">
+        <label for="cantidad" class="form-label">Cantidad</label>
+        <input type="number" id="cantidad" name="cantidad" class="form-control" min="1" required>
+      </div>
+      
+      <!-- Dirección de envío -->
+      <div class="mb-3">
+        <label for="direccion" class="form-label">Dirección de envío</label>
+        <textarea id="direccion" name="direccion" rows="3" class="form-control" required></textarea>
+      </div>
+      
+      <!-- Método de pago -->
+      <div class="mb-3">
+        <label class="form-label">Método de pago</label>
+        <div class="form-check">
+          <input type="radio" id="tarjeta" name="pago" value="tarjeta" class="form-check-input" required>
+          <label for="tarjeta" class="form-check-label">Tarjeta de crédito/débito</label>
+        </div>
+        <div class="form-check">
+          <input type="radio" id="paypal" name="pago" value="paypal" class="form-check-input" required>
+          <label for="paypal" class="form-check-label">PayPal</label>
+        </div>
+        <div class="form-check">
+          <input type="radio" id="transferencia" name="pago" value="transferencia" class="form-check-input" required>
+          <label for="transferencia" class="form-check-label">Transferencia bancaria</label>
+        </div>
+      </div>
+      
+      <!-- Botón -->
+      <button type="submit" class="btn btn-primary w-100">Confirmar pedido</button>
+    </form>
+  </div>
+
+</body>
+</html>
